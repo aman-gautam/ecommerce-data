@@ -2,15 +2,6 @@
 
 A comprehensive synthetic e-commerce dataset with 10 million orders, 2.5 million customers, and realistic data quality issues for testing and development purposes.
 
-## 📊 Dataset Overview
-
-### Dataset Statistics
-- **Orders**: 10,000,000 records
-- **Deliveries**: 10,000,000 records (1:1 mapping with orders)
-- **Customers**: 2,500,000 records
-- **Products**: 20 records
-- **Date Range**: January 2020 - September 2025
-- **File Format**: Parquet (compressed)
 
 ## 🗂️ Dataset Structure
 
